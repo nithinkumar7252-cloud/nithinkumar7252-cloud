@@ -6,7 +6,7 @@
 
 **Builder • Drones, Embedded Hardware & Android Apps**
 
-[![Blue Bird](https://img.shields.io/badge/Featured-Blue__Bird_Drone-38bdf8?style=for-the-badge&logo=github&logoColor=0b1120)](https://github.com/nithinkumar7252-cloud/Blue-Bird)
+[![Blue Bird](https://img.shields.io/badge/Featured-Blue_Bird_Drone-38bdf8?style=for-the-badge&logo=github&logoColor=0b1120)](https://github.com/nithinkumar7252-cloud/Blue-Bird)
 [![Latest Release](https://img.shields.io/badge/Release-v1.1.0_(433_MHz)-fbbf24?style=for-the-badge)](https://github.com/nithinkumar7252-cloud/Blue-Bird/releases/tag/v1.1.0)
 
 </div>
